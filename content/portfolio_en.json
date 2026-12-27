@@ -112,7 +112,8 @@
       "React.js",
       "WebSockets / MQTT",
       "CI/CD & Docker",
-      "DevOps & Cloud Builds"
+      "DevOps & Cloud Builds",
+      "Agentic Workflow"
     ],
     "embedded": [
       "STM32 / ESP32 / Atmega",
@@ -744,7 +745,8 @@
       "multirotor dynamics",
       "flight controller design",
       "drone control systems",
-      "aerial robotics"
+      "aerial robotics",
+      "agentic workflow"
     ]
   }
 }
