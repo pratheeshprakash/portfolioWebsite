@@ -4,7 +4,8 @@
     "title": "Autonomous Robotics Systems Architect",
     "easterEgg": "Possess the innate ability to transform Challenges to Solutions",
     "summary": "I am a Senior Autonomous Systems Architect with over a decade and a half of experience in full-stack robotics development. My expertise spans across both software and hardware for robots, drones, and IoT, utilizing technologies like ROS, Python, C, and C++.\n\nI specialize in mission-planners, rapid prototyping, product development, and mechanical & electronic design. I have a proven track record in leading multi-disciplinary teams, solving complex engineering challenges, and building Autonomous Mobile Robots (AMRs) and drones. With a solid foundation in mechatronics, software design, and digital manufacturing, I ensure the efficient use of resources and timely project completion.",
-    "tagline": "From silicon to autonomy - I build robotics & IoT systems that work in the real world.",
+    "tagline": "From silicon to autonomy - I build secure, hardened robotics & IoT systems that work in the real world.",
+    "heroBadge": "Robotics · Embedded · IoT · Cyber Security",
     "location": "Sønderborg, Denmark",
     "openToRemote": true,
     "cvUrl": "/content/Pratheesh_CV_Autonomous_Robotics_Systems_Architect.pdf",
@@ -35,6 +36,10 @@
       {
         "name": "Drones",
         "icon": "Send"
+      },
+      {
+        "name": "Cyber Security",
+        "icon": "Shield"
       }
     ]
   },
@@ -47,12 +52,13 @@
     "about": "About",
     "featuredWork": "Featured Systems",
     "skills": "Expertise",
+    "security": "Security",
     "achievements": "Recognition",
     "collaboration": "Collaboration"
   },
   "about": {
     "paragraph1": "I am an Autonomous Robotics Systems Architect with more than one and a half decades of end-to-end product development experience spanning robotics, embedded devices, and industrial IoT. My engineering philosophy centers on bridging the gap between hardware constraints and software intelligence to build reliable, real-world systems.",
-    "paragraph2": "Throughout my career, I've had the privilege of founding a robotics company, leading engineering departments, and designing safety-critical systems for international leaders like Danfoss. I specialize in custom AMR kinematics, control systems, RTOS firmware development, and interactive HIL web visualization stacks.",
+    "paragraph2": "Throughout my career, I've had the privilege of founding a robotics company, leading engineering departments, and designing safety-critical systems for international leaders like Danfoss. I specialize in custom AMR kinematics, control systems, RTOS firmware development, interactive HIL web visualization stacks, and cyber security & network hardening for connected industrial fleets.",
     "paragraph3": "Beyond engineering, I am passionate about nurturing the hardware community. I spearheaded the 'Electronics @ School' project, deploying custom analog education kits to 3,000+ schools, and continue to support deep-tech startups as a fractional advisor and team mentor."
   },
   "socialProof": [
@@ -88,6 +94,10 @@
       {
         "title": "Kinematics & Control Algorithms",
         "description": "Assisting with differential drive, holonomic movement kinematics, path planning tuning (Nav2/ROS), and custom motor control loops."
+      },
+      {
+        "title": "Cyber Security & Network Hardening",
+        "description": "Auditing robotics and industrial IoT architectures, enforcing zero-trust OT/IT segmentation, hardening edge Linux hosts, and securing SROS2/mTLS telemetry."
       }
     ]
   },
@@ -124,12 +134,106 @@
       "Rapid Prototyping",
       "Flight Controller HW Design"
     ],
+    "security": [
+      "Zero-Trust Networking",
+      "Network Segmentation & VLANs",
+      "Firewall & VPN Hardening",
+      "ROS 2 / DDS Security (SROS2)",
+      "TLS / mTLS & PKI",
+      "Linux & Edge Host Hardening",
+      "Secure Boot & Signed OTA",
+      "OT / Industrial Network Defense",
+      "CI/CD Secret & SBOM Scanning"
+    ],
     "leadership": [
       "Cross-functional Team Lead",
       "Stakeholder Management",
       "Vendor & DFM Coordination",
       "Technical Writing & Advisory",
       "Curriculum Design"
+    ]
+  },
+  "securityHardening": {
+    "eyebrow": "Defense in Depth",
+    "heading": "Cyber Security & Network Hardening",
+    "description": "Securing autonomous robotics fleets, embedded controllers, and industrial IoT networks from silicon to cloud with zero-trust network boundaries, hardened hosts, and cryptographic verification.",
+    "architectureTitle": "Layered Defense-in-Depth Topology",
+    "architectureSubtitle": "Every deployed robot and edge node enforces strict isolation across four interlocking security perimeters.",
+    "pillars": [
+      {
+        "id": "network-hardening",
+        "title": "Zero-Trust Network Hardening",
+        "summary": "Isolating robot fleets, Safety PLCs, and edge gateways using strict micro-segmentation, encrypted overlays, and default-deny firewall policies.",
+        "icon": "Network",
+        "highlights": [
+          "OT / IT VLAN Micro-Segmentation",
+          "WireGuard & Tailscale Mesh VPN",
+          "Stateful Firewall & Port Lockdown",
+          "Zero-Trust Reverse Proxy Ingress"
+        ]
+      },
+      {
+        "id": "robotics-security",
+        "title": "Robotics & SROS2 Security",
+        "summary": "Protecting ROS 2 discovery, DDS transport, and fleet orchestration channels against spoofing, replay attacks, and unauthorized actuation.",
+        "icon": "ShieldCheck",
+        "highlights": [
+          "SROS2 Enclaves & Access Policies",
+          "mTLS & X.509 Node Identity",
+          "Authenticated Command Planes",
+          "Safety PLC Boundary Isolation"
+        ]
+      },
+      {
+        "id": "host-embedded-hardening",
+        "title": "Edge & Embedded Hardening",
+        "summary": "Minimizing attack surface on industrial Linux computers and microcontrollers through verified boot, key-only access, and immutable runtime footprints.",
+        "icon": "Lock",
+        "highlights": [
+          "Secure Boot & Signed Firmware OTA",
+          "CIS Linux & SSH Key-Only Hardening",
+          "Least-Privilege Containers",
+          "Encrypted Secrets & Storage"
+        ]
+      },
+      {
+        "id": "continuous-auditing",
+        "title": "Continuous Auditing & Supply Chain",
+        "summary": "Embedding automated security verification across CI/CD pipelines, containerized robot releases, and encrypted field telemetry streams.",
+        "icon": "Radar",
+        "highlights": [
+          "Automated Secret & SAST Scanning",
+          "Dependency & Container CVE Audits",
+          "Encrypted MQTT & WebSocket TLS",
+          "Centralized Security Telemetry"
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "id": "perimeter",
+        "zone": "Layer 01 · Perimeter",
+        "name": "Zero-Trust Ingress & VPN Mesh",
+        "controls": "WireGuard / Tailscale · Stateful Firewalls · Least-Privilege Bastions"
+      },
+      {
+        "id": "network",
+        "zone": "Layer 02 · Network",
+        "name": "Segmented OT / Fleet Transport",
+        "controls": "Isolated VLANs · mTLS & SROS2 Enclaves · Encrypted Telemetry"
+      },
+      {
+        "id": "host",
+        "zone": "Layer 03 · Edge Host",
+        "name": "Hardened Linux & Container Runtime",
+        "controls": "CIS Benchmarks · Key-Only SSH · Rootless Containers & Seccomp"
+      },
+      {
+        "id": "hardware",
+        "zone": "Layer 04 · Silicon & Safety",
+        "name": "Firmware Integrity & Safety Boundary",
+        "controls": "Secure Boot · Signed OTA Rollback · Hardware Safety PLC Isolation"
+      }
     ]
   },
   "achievements": [
@@ -746,7 +850,15 @@
       "flight controller design",
       "drone control systems",
       "aerial robotics",
-      "agentic workflow"
+      "agentic workflow",
+      "cyber security",
+      "network hardening",
+      "robotics security",
+      "SROS2",
+      "zero-trust networking",
+      "OT network security",
+      "embedded security",
+      "IoT security"
     ]
   }
 }
