@@ -1,22 +1,31 @@
 {
   "personal": {
     "name": "Pratheesh Prakash",
-    "title": "Autonomous Robotics Systems Architect",
+    "title": "Autonomous Robotics & Agentic AI Systems Architect",
+    "heroBadge": "Agentic Workflows · AI Process Optimization · Robotics · Cyber Security",
+    "heroBadges": [
+      "Agentic Loops",
+      "AI Optimization",
+      "ROS2 & Security"
+    ],
     "easterEgg": "Possess the innate ability to transform Challenges to Solutions",
-    "summary": "I am a Senior Autonomous Systems Architect with over a decade and a half of experience in full-stack robotics development. My expertise spans across both software and hardware for robots, drones, and IoT, utilizing technologies like ROS, Python, C, and C++.\n\nI specialize in mission-planners, rapid prototyping, product development, and mechanical & electronic design. I have a proven track record in leading multi-disciplinary teams, solving complex engineering challenges, and building Autonomous Mobile Robots (AMRs) and drones. With a solid foundation in mechatronics, software design, and digital manufacturing, I ensure the efficient use of resources and timely project completion.",
-    "tagline": "From silicon to autonomy - I build secure, hardened robotics & IoT systems that work in the real world.",
-    "heroBadge": "Robotics · Embedded · IoT · Cyber Security",
+    "summary": "I am a Senior Autonomous Systems Architect with over a decade and a half of experience in full-stack robotics development and AI-driven engineering workflows. My expertise spans software and hardware for robots, drones, and IoT, combined with guardrailed multi-agent workflows, process optimization, and cyber security & network hardening.\n\nI specialize in agentic workflow architecture, AI-based process optimization, mission-planners, SIL/HIL verification platforms, and secure end-to-end product development. I have a proven track record of leading multi-disciplinary teams, turning months-long manual engineering loops into verified automated pipelines, and shipping hardened Autonomous Mobile Robots (AMRs) and drones.",
+    "tagline": "From silicon to agentic autonomy — I architect secure robotics systems and AI-driven engineering workflows that compress months of manual effort into verified hours.",
     "location": "Sønderborg, Denmark",
     "openToRemote": true,
     "cvUrl": "/content/Pratheesh_CV_Autonomous_Robotics_Systems_Architect.pdf",
     "headshotUrl": "/content/images/head_shot.jpg",
-    "quote": "Driven by passion, innovation, and a relentless pursuit of progress, I strive to create solutions that redefine possibilities in embedded, IoT and Robotics",
+    "quote": "Driven by passion, innovation, and a relentless pursuit of progress, I combine physical robotics rigor with agentic AI workflows to turn complex engineering bottlenecks into reliable, automated systems.",
     "contact": {
       "email": "pratheeshprakash@gmail.com",
       "github": "github.com/pratheeshprakash",
       "linkedin": "linkedin.com/in/pratheeshprakash"
     },
     "expertise": [
+      {
+        "name": "Agentic AI",
+        "icon": "Workflow"
+      },
       {
         "name": "Robotics",
         "icon": "Bot"
@@ -44,6 +53,7 @@
     ]
   },
   "sections": {
+    "agenticWorkflow": "Agentic AI",
     "projectTimeline": "Project Timeline",
     "getInTouch": "Get in Touch",
     "overview": "Overview",
@@ -56,52 +66,275 @@
     "achievements": "Recognition",
     "collaboration": "Collaboration"
   },
+  "agenticWorkflow": {
+    "eyebrow": "Agentic Workflow & AI Process Optimization",
+    "heading": "Deterministic Agentic Engineering at Systems Scale",
+    "description": "Bringing safety-critical robotics discipline to AI workflows: multi-agent orchestration paired with strict specifications, simulation verification gates, and measurable process compression.",
+    "pipelineHeading": "Closed-Loop Agentic Architecture",
+    "pipelineSubtitle": "Select any stage to inspect inputs, autonomous actions, and deterministic verification guardrails.",
+    "stages": [
+      {
+        "id": "context_ingestion",
+        "step": "01",
+        "title": "Context & Spec Ingestion",
+        "shortLabel": "Ingest",
+        "icon": "Database",
+        "summary": "Transform raw engineering artifacts—URDF models, ROS2 graphs, issue backlogs, telemetry logs, and constraints—into structured, machine-verifiable specifications before a single line of code is written.",
+        "inputs": [
+          "URDF / kinematic models & hardware limits",
+          "Architecture specs & backlog requirements",
+          "Telemetry traces & failing CI logs"
+        ],
+        "agentActions": [
+          "Maps repository interfaces, dependencies, and safety constraints",
+          "Normalizes ambiguous goals into checkable acceptance criteria",
+          "Identifies reusable components and blast-radius boundaries"
+        ],
+        "guardrails": [
+          "Schema-validated specs with explicit non-goals",
+          "Zero-secret context hygiene & scoped file permissions"
+        ],
+        "outcome": "Eliminates guesswork and reduces downstream rework before execution begins."
+      },
+      {
+        "id": "multi_agent_planning",
+        "step": "02",
+        "title": "Multi-Agent Orchestration",
+        "shortLabel": "Orchestrate",
+        "icon": "GitBranch",
+        "summary": "Decompose complex systems changes into bounded, specialized agent roles—research, implementation, simulation testing, and code review—operating over isolated worktrees and clear handoff contracts.",
+        "inputs": [
+          "Approved technical spec & target constraints",
+          "Task dependency graph & ownership boundaries"
+        ],
+        "agentActions": [
+          "Splits cross-cutting work into atomic, verifiable tasks",
+          "Routes domain steps to specialized skills (ROS2, HIL, UX, QA)",
+          "Tracks state transitions and enforces minimum-viable diffs"
+        ],
+        "guardrails": [
+          "Isolated branch/worktree execution per workstream",
+          "Human-in-the-loop checkpoints for architectural & safety boundaries"
+        ],
+        "outcome": "Parallelizes engineering throughput while keeping diffs small, clean, and auditable."
+      },
+      {
+        "id": "autonomous_execution",
+        "step": "03",
+        "title": "Tool-Driven Execution",
+        "shortLabel": "Execute",
+        "icon": "Cpu",
+        "summary": "Agents operate real engineering tools—compilers, kinematic calculators, simulators, translation engines, and build pipelines—rather than generating unverified text in isolation.",
+        "inputs": [
+          "Bounded task briefs & typed interfaces",
+          "Domain CLI tools, test harnesses & emulation stacks"
+        ],
+        "agentActions": [
+          "Synthesizes production TypeScript, Python, and C++ changes",
+          "Generates dynamic LiDAR safety zones & simulation scenarios",
+          "Executes incremental content localization & asset pipelines"
+        ],
+        "guardrails": [
+          "Strict TypeScript, ESLint, and schema validation on every edit",
+          "Zero placeholder data; grounded against real codebase symbols"
+        ],
+        "outcome": "Compresses multi-week repetitive engineering tasks into repeatable tool runs."
+      },
+      {
+        "id": "deterministic_verification",
+        "step": "04",
+        "title": "Deterministic Verification Gates",
+        "shortLabel": "Verify",
+        "icon": "ShieldCheck",
+        "summary": "Every agentic output passes objective, automated verification—unit tests, SIL/HIL emulators, static analysis, and secret scans—so probabilistic AI generation always converges on deterministic engineering quality.",
+        "inputs": [
+          "Candidate patches & generated configurations",
+          "Automated test suites, SIL/HIL rigs & security rules"
+        ],
+        "agentActions": [
+          "Runs unit, integration, and kinematic safety assertions",
+          "Validates virtualized Safety PLC and battery behaviors in SIL/HIL",
+          "Executes secret pattern scanning and production build checks"
+        ],
+        "guardrails": [
+          "No passing claim without fresh command output evidence",
+          "Tests and security scans can never be weakened to force green builds"
+        ],
+        "outcome": "Catches regressions pre-hardware and guarantees production-ready reliability."
+      },
+      {
+        "id": "self_healing_delivery",
+        "step": "05",
+        "title": "Self-Healing CI & Delivery",
+        "shortLabel": "Deliver",
+        "icon": "Rocket",
+        "summary": "Close the operational loop by monitoring CI runs to completion, diagnosing root causes directly from failing logs, applying bounded surgical fixes, and publishing traceable releases.",
+        "inputs": [
+          "GitHub Actions CI/CD runs & deployment logs",
+          "Release version policies & structured PR checklists"
+        ],
+        "agentActions": [
+          "Watches PR pipelines and classifies transient vs. deterministic failures",
+          "Applies bounded root-cause CI fixes and re-verifies locally",
+          "Updates backlog state, PR documentation, and semantic release tags"
+        ],
+        "guardrails": [
+          "Bounded retry cap (max 3 autonomous CI-fix attempts)",
+          "Full audit trail across commits, PR summaries, and release tags"
+        ],
+        "outcome": "Delivers continuous, low-friction shipping velocity with full engineering traceability."
+      }
+    ],
+    "optimizationsHeading": "AI-Driven Process Optimization in Practice",
+    "optimizationsSubtitle": "Concrete examples of how structured automation and agentic workflows eliminate engineering bottlenecks across robotics, verification, and software operations.",
+    "optimizations": [
+      {
+        "id": "amr_safety_zone_optimization",
+        "category": "robotics",
+        "categoryLabel": "Robotics & Safety",
+        "title": "Automated LiDAR Safety-Zone Synthesis",
+        "impactMetric": "Months → Hours",
+        "impactSubtext": "Configuration cycle time",
+        "beforeLabel": "Manual Engineering Bottleneck",
+        "beforeDescription": "Engineers manually extracted chassis geometry, calculated stopping-distance envelopes in spreadsheets, and tuned LiDAR safety fields on physical AMRs over several months per variant.",
+        "afterLabel": "Model-Driven Automated Pipeline",
+        "afterDescription": "Automated pipeline ingests robot URDF models and kinematic limits to compute, visualize, and verify dynamic safety zones programmatically in hours with consistent safety margins.",
+        "architecturePattern": "URDF Parsing → Kinematic Envelope Solver → Automated Field Validation",
+        "technologies": [
+          "Python",
+          "URDF Modeling",
+          "LiDAR Safety Fields",
+          "Kinematic Constraints"
+        ]
+      },
+      {
+        "id": "sil_hil_verification_loop",
+        "category": "verification",
+        "categoryLabel": "Verification & CI",
+        "title": "Closed-Loop SIL/HIL & Automated Triage",
+        "impactMetric": "Pre-Hardware",
+        "impactSubtext": "Defect detection & validation",
+        "beforeLabel": "Hardware-Bound Testing Bottleneck",
+        "beforeDescription": "Software teams waited for scarce physical robots and manual Safety PLC bench setups to validate kinematics, sensor fusion, and edge cases, delaying bug discovery until integration.",
+        "afterLabel": "Virtualized Emulation & Telemetry Loop",
+        "afterDescription": "High-fidelity SIL/HIL platform with custom Safety PLC and battery emulators plus real-time web visualizers enables continuous end-to-end validation and rapid root-cause triage before hardware touch.",
+        "architecturePattern": "SIL/HIL Emulators → WebSocket Telemetry → Automated Regression Checks",
+        "technologies": [
+          "SIL / HIL Testing",
+          "Safety PLC Emulator",
+          "Gazebo / RViz",
+          "React & WebSockets"
+        ]
+      },
+      {
+        "id": "agentic_devops_localization",
+        "category": "operations",
+        "categoryLabel": "Engineering Ops",
+        "title": "Agentic DevOps & Hybrid AI Content Pipelines",
+        "impactMetric": "30%+ Faster",
+        "impactSubtext": "Engineering & tuning iteration",
+        "beforeLabel": "Fragmented Manual Workflows",
+        "beforeDescription": "Manual multi-locale content syncing, repetitive tooling updates, and slow cross-stack debugging created high cognitive load and drift between specs, code, and deployment artifacts.",
+        "afterLabel": "Guardrailed Multi-Agent & Delta Pipelines",
+        "afterDescription": "Spec-driven agentic workflows combine automated testing, hash-based incremental DeepL + LLM localization, real-time point-cloud visualization tools, and CI self-healing loops to ship zero-drift releases.",
+        "architecturePattern": "Delta Detection → Agentic Synthesis → Strict CI & Secret Gates",
+        "technologies": [
+          "Agentic Workflows",
+          "DeepL + LLM Refinement",
+          "CI/CD & Docker",
+          "TypeScript & Vitest"
+        ]
+      }
+    ]
+  },
   "about": {
-    "paragraph1": "I am an Autonomous Robotics Systems Architect with more than one and a half decades of end-to-end product development experience spanning robotics, embedded devices, and industrial IoT. My engineering philosophy centers on bridging the gap between hardware constraints and software intelligence to build reliable, real-world systems.",
-    "paragraph2": "Throughout my career, I've had the privilege of founding a robotics company, leading engineering departments, and designing safety-critical systems for international leaders like Danfoss. I specialize in custom AMR kinematics, control systems, RTOS firmware development, interactive HIL web visualization stacks, and cyber security & network hardening for connected industrial fleets.",
-    "paragraph3": "Beyond engineering, I am passionate about nurturing the hardware community. I spearheaded the 'Electronics @ School' project, deploying custom analog education kits to 3,000+ schools, and continue to support deep-tech startups as a fractional advisor and team mentor."
+    "paragraph1": "I am an Autonomous Robotics & Agentic AI Systems Architect with more than 15 years of end-to-end product development experience spanning industrial robotics, embedded devices, IoT, and AI-driven engineering workflows. My philosophy bridges physical hardware constraints with deterministic software and agentic automation to build secure systems that work reliably in the real world.",
+    "paragraph2": "Throughout my career, I have founded a robotics company, led engineering departments, and architected safety-critical autonomous systems for international leaders including Danfoss and The Mobile Robot Company. Today, I combine deep AMR kinematics, SIL/HIL simulation, RTOS expertise, and cyber security & network hardening with guardrailed agentic workflows that compress months of manual configuration, testing, and integration into verified automated pipelines.",
+    "paragraph3": "Beyond systems architecture, I am passionate about scaling engineering capability across communities and teams. I spearheaded the 'Electronics @ School' initiative—deploying custom STEM hardware kits to 3,000+ schools—and advise deep-tech teams on adopting practical AI process optimization, HIL validation, and hardened robotics architectures.",
+    "pillars": [
+      {
+        "icon": "Workflow",
+        "title": "Agentic Workflows",
+        "description": "Spec-driven multi-agent orchestration with strict verification gates, tool integration, and bounded self-healing CI loops."
+      },
+      {
+        "icon": "Sparkles",
+        "title": "AI Process Optimization",
+        "description": "Eliminating engineering bottlenecks by turning manual configuration, testing, and localization loops into automated pipelines."
+      },
+      {
+        "icon": "Cpu",
+        "title": "Robotics & Silicon",
+        "description": "Full-stack autonomy from custom PCBs and RTOS firmware to ROS2 navigation, kinematics, and sensor fusion."
+      },
+      {
+        "icon": "ShieldCheck",
+        "title": "Security & SIL/HIL Rigor",
+        "description": "Cyber security, network hardening, dynamic safety zones, and virtualized HIL validation for resilient deployments."
+      }
+    ]
   },
   "socialProof": [
     {
       "value": "15+",
-      "label": "Years in Industry"
+      "label": "Years in Autonomous Systems"
+    },
+    {
+      "value": "Months → Hours",
+      "label": "Process Optimization Impact"
     },
     {
       "value": "3,000+",
       "label": "Schools Impacted"
     },
     {
-      "value": "40 Under 40",
-      "label": "National Award"
-    },
-    {
-      "value": "IEEE",
-      "label": "Published Author"
+      "value": "IEEE & 40U40",
+      "label": "Published Author & Awardee"
     }
   ],
   "collaboration": {
-    "heading": "Technical Advisory & Team Mentorship",
-    "description": "I collaborate selectively with engineering teams and deep-tech startups to resolve complex hurdles and accelerate development.",
+    "heading": "Agentic AI & Robotics Systems Advisory",
+    "description": "I partner selectively with engineering leaders and deep-tech teams to architect autonomous systems and deploy high-leverage AI process optimization.",
     "areas": [
       {
+        "icon": "Workflow",
+        "title": "Agentic Workflow & AI Process Optimization",
+        "description": "Designing guardrailed multi-agent engineering pipelines, automated verification loops, and AI-assisted tooling that measurably accelerate delivery without sacrificing safety."
+      },
+      {
+        "icon": "Network",
         "title": "System Architecture Review",
-        "description": "Evaluating robotics stacks, sensors (Lidar/Radar fusion), and hardware-software communication paths to eliminate latency and architectural bottlenecks."
+        "description": "Evaluating robotics stacks, sensor fusion (LiDAR/Radar), and hardware-software communication paths to eliminate latency and architectural bottlenecks."
       },
       {
+        "icon": "HelpCircle",
         "title": "Hardware Debugging & HIL Setup",
-        "description": "Mentoring teams stuck on physical board issues, motor driver noise, or setting up reliable Hardware-in-the-Loop simulation environments."
+        "description": "Mentoring teams through physical board bring-up, motor driver noise, and building reliable SIL/HIL simulation and Safety PLC emulation environments."
       },
       {
+        "icon": "Navigation",
         "title": "Kinematics & Control Algorithms",
-        "description": "Assisting with differential drive, holonomic movement kinematics, path planning tuning (Nav2/ROS), and custom motor control loops."
+        "description": "Assisting with differential and holonomic kinematics, Nav2/ROS2 motion planning tuning, dynamic safety fields, and custom motor control loops."
       },
       {
+        "icon": "ShieldCheck",
         "title": "Cyber Security & Network Hardening",
         "description": "Auditing robotics and industrial IoT architectures, enforcing zero-trust OT/IT segmentation, hardening edge Linux hosts, and securing SROS2/mTLS telemetry."
       }
     ]
   },
   "skills": {
+    "aiWorkflow": [
+      "Agentic Workflow Architecture",
+      "Multi-Agent Orchestration",
+      "AI Process Optimization",
+      "Spec-Driven AI Engineering",
+      "Deterministic Verification Gates",
+      "Automated CI/CD Self-Healing",
+      "LLM Tool-Use & Context Design",
+      "Hybrid DeepL + LLM Pipelines",
+      "Human-in-the-Loop Guardrails"
+    ],
     "robotics": [
       "ROS / ROS2",
       "SLAM Navigation",
@@ -118,7 +351,7 @@
     "software": [
       "C++ (C++14/17)",
       "Python",
-      "JavaScript / Node.js",
+      "TypeScript / Node.js",
       "React.js",
       "WebSockets / MQTT",
       "CI/CD & Docker",
@@ -147,6 +380,7 @@
     ],
     "leadership": [
       "Cross-functional Team Lead",
+      "AI Transformation Advisory",
       "Stakeholder Management",
       "Vendor & DFM Coordination",
       "Technical Writing & Advisory",
@@ -272,6 +506,22 @@
     "error": "Sorry, something went wrong. Please try again later."
   },
   "timeline": [
+    {
+      "id": "agentic_engineering_workflows",
+      "type": "project",
+      "title": "Agentic Engineering & AI Process Optimization Stack",
+      "year": "2026",
+      "description": "Architected spec-driven multi-agent engineering workflows, deterministic CI verification gates, and hybrid AI automation pipelines to eliminate manual bottlenecks across robotics and software delivery.",
+      "detailedOverview": "Designed and operationalized a structured agentic workflow framework that applies safety-critical robotics engineering rigor to AI-assisted software and systems development. The architecture pairs explicit technical specifications and modular domain skills (ROS2, kinematics, security, QA, and UX) with isolated worktree execution, automated unit/integration test gates, secret scanning, and bounded self-healing CI loops.\n\nAlongside engineering delivery automation, built a hybrid DeepL + LLM incremental content localization pipeline using content-hash delta detection and semantic grouping to prevent drift while minimizing API cost. Across robotics tooling, DevOps, and release engineering, these workflows turn repetitive manual cycles into traceable, repeatable, and verified automated pipelines.",
+      "tech": [
+        "Agentic Workflow",
+        "AI Process Optimization",
+        "Multi-Agent Orchestration",
+        "CI/CD Self-Healing",
+        "TypeScript",
+        "Python"
+      ]
+    },
     {
       "id": "amr_safety_zone_generator",
       "type": "project",
@@ -823,9 +1073,14 @@
     }
   ],
   "seo": {
-    "title": "Pratheesh Prakash - Robotics & Embedded Systems Engineer",
-    "description": "Pratheesh Prakash - Robotics & Embedded Systems Engineer Portfolio",
+    "title": "Pratheesh Prakash - Autonomous Robotics & Agentic AI Systems Architect",
+    "description": "Portfolio of Pratheesh Prakash — Autonomous Robotics Systems Architect specializing in Agentic Workflows, AI Process Optimization, ROS2, and SIL/HIL engineering.",
     "keywords": [
+      "agentic workflow",
+      "AI process optimization",
+      "agentic AI engineer",
+      "multi-agent orchestration",
+      "engineering workflow automation",
       "robotics engineer",
       "control systems engineer",
       "autonomous control systems engineer",
@@ -850,7 +1105,6 @@
       "flight controller design",
       "drone control systems",
       "aerial robotics",
-      "agentic workflow",
       "cyber security",
       "network hardening",
       "robotics security",
