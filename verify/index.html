@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src https://*.supabase.co 'self'; base-uri 'none'; form-action 'none';"
+    />
+    <meta name="career-hub-verify-endpoint" content="https://ajoqexxzfgohrkiuaxdw.supabase.co" />
+    <meta name="career-hub-verify-key" content="sb_publishable_4plEaQb-aDevMqVBUmDxLg_c7yVkwQy" />
+    <title>Verify Document Integrity | Pratheesh Prakash</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0a1120;
+        --surface: #111c33;
+        --border: #223556;
+        --text: #e6eefb;
+        --muted: #9eb1cf;
+        --accent: #38bdf8;
+        --ok: #22c55e;
+        --warn: #f59e0b;
+        --err: #ef4444;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        padding: 2rem 1.25rem 4rem;
+      }
+      main {
+        max-width: 44rem;
+        margin: 0 auto;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-top: 1.25rem;
+      }
+      h1 { font-size: 1.75rem; margin: 0 0 0.5rem; line-height: 1.25; }
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 0.35rem;
+      }
+      input[type="text"],
+      input[type="file"] {
+        width: 100%;
+        padding: 0.65rem 0.75rem;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background: #0b1426;
+        color: var(--text);
+        font-size: 1rem;
+      }
+      .field + .field { margin-top: 1rem; }
+      button {
+        margin-top: 1.25rem;
+        background: var(--accent);
+        color: #061322;
+        border: none;
+        border-radius: 8px;
+        padding: 0.7rem 1.25rem;
+        font-size: 1rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      button:disabled { opacity: 0.55; cursor: not-allowed; }
+      .muted { color: var(--muted); font-size: 0.92rem; }
+      .result {
+        margin-top: 1.25rem;
+        padding: 1rem 1.1rem;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        display: none;
+      }
+      .result[data-visible="true"] { display: block; }
+      .result[data-state="match"] { border-color: var(--ok); background: rgba(34, 197, 94, 0.12); }
+      .result[data-state="mismatch"] { border-color: var(--err); background: rgba(239, 68, 68, 0.12); }
+      .result[data-state="withdrawn"] { border-color: var(--warn); background: rgba(245, 158, 11, 0.12); }
+      .result[data-state="not_found"],
+      .result[data-state="unavailable"] { border-color: var(--muted); background: rgba(158, 177, 207, 0.1); }
+      .result-title { font-weight: 700; margin: 0 0 0.35rem; font-size: 1.05rem; }
+      .result-detail { margin: 0; }
+      .result-limit { margin: 0.6rem 0 0; font-size: 0.88rem; color: var(--muted); }
+      a { color: var(--accent); text-underline-offset: 3px; }
+      footer {
+        margin-top: 2rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="muted">Local browser integrity check · No file upload · No analytics</p>
+      <h1>Verify document</h1>
+      <p class="muted">
+        Select the PDF file on your device to verify that its exact bytes match the version I
+        approved. Hashing runs locally in your browser using Web Crypto — your file, filename, and
+        local digest are never uploaded.
+      </p>
+
+      <section class="card" aria-label="Document verification form">
+        <div class="field">
+          <label for="verification-id">Verification ID</label>
+          <input
+            id="verification-id"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Paste 32-character verification ID from the PDF link"
+          />
+        </div>
+
+        <div class="field">
+          <label for="pdf-file">Local PDF file</label>
+          <input id="pdf-file" type="file" accept="application/pdf,.pdf" />
+        </div>
+
+        <button id="verify-button" type="button">Verify locally</button>
+
+        <div id="result-box" class="result" role="status" aria-live="polite" data-visible="false">
+          <p id="result-title" class="result-title"></p>
+          <p id="result-detail" class="result-detail"></p>
+          <p id="result-limit" class="result-limit"></p>
+        </div>
+      </section>
+
+      <footer>
+        <a href="/how-it-works/">How it works</a>
+      </footer>
+    </main>
+    <script src="/verify/verify.js" defer></script>
+  </body>
+</html>

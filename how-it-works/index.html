@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none';"
+    />
+    <title>How It Works — Document Integrity Verification | Pratheesh Prakash</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0a1120;
+        --surface: #111c33;
+        --border: #223556;
+        --text: #e6eefb;
+        --muted: #9eb1cf;
+        --accent: #38bdf8;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+        padding: 2rem 1.25rem 4rem;
+      }
+      main {
+        max-width: 46rem;
+        margin: 0 auto;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-top: 1.25rem;
+      }
+      h1 { font-size: 1.75rem; margin: 0 0 0.5rem; line-height: 1.25; }
+      h2 { font-size: 1.15rem; margin: 0 0 0.65rem; color: var(--accent); }
+      p, li { color: var(--text); }
+      .muted { color: var(--muted); font-size: 0.95rem; }
+      .quote {
+        border-left: 3px solid var(--accent);
+        padding-left: 1rem;
+        margin: 0.75rem 0;
+      }
+      ol { padding-left: 1.25rem; margin: 0.5rem 0 0; }
+      li + li { margin-top: 0.45rem; }
+      a { color: var(--accent); text-underline-offset: 3px; }
+      footer {
+        margin-top: 2rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="muted">Quiet confidence. Visible engineering. Personal accountability.</p>
+      <h1>How this application workflow works</h1>
+
+      <section class="card" aria-labelledby="disclosure-heading">
+        <h2 id="disclosure-heading">CV Disclosure (v1.0)</h2>
+        <div class="quote">
+          <p><strong>This application is also part of my engineering portfolio.</strong></p>
+          <p>
+            I designed and built the AI workflow that prepared this application. I personally
+            selected this opportunity and verified its contents.
+          </p>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="process-heading">
+        <h2 id="process-heading">Actual workflow</h2>
+        <ol>
+          <li>
+            <strong>Private local preparation:</strong> Draft career records stay inside my private
+            homelab environment. Private notes, application history, and unapproved drafts never
+            leave the homelab.
+          </li>
+          <li>
+            <strong>Human selection and factual review:</strong> I personally choose each role,
+            check every technical claim against real project records, and approve the final PDF.
+          </li>
+          <li>
+            <strong>Exact-byte registration:</strong> Before PDF rendering, an opaque random
+            verification ID is reserved. After final approval, a SHA-256 digest is calculated over
+            the exact PDF bytes and stored behind an exact-ID lookup with no public list.
+          </li>
+          <li>
+            <strong>Local browser verification:</strong> On the
+            <a href="/verify/">Verify document</a> page, your browser calculates the SHA-256 digest
+            of your local PDF using Web Crypto. Your PDF file, filename, and local digest never
+            leave your device.
+          </li>
+        </ol>
+      </section>
+
+      <section class="card" aria-labelledby="limits-heading">
+        <h2 id="limits-heading">Scope and limits</h2>
+        <p>
+          Document verification checks <strong>file integrity only</strong> — whether the file on
+          your device matches the exact final bytes I approved for that verification ID. It does not
+          independently certify career claims or independently authenticate this website. I remain
+          personally accountable for every fact in the document.
+        </p>
+        <p class="muted">
+          This page uses zero analytics, zero third-party scripts, and zero cookies.
+        </p>
+      </section>
+
+      <footer>
+        <a href="/verify/">Verify a document</a> · <a href="/">Pratheesh Prakash</a>
+      </footer>
+    </main>
+  </body>
+</html>
