@@ -1,0 +1,52 @@
+# Allow search engines and AI retrieval crawlers to index the portfolio.
+# Verification utility routes carry noindex and are excluded.
+
+User-agent: *
+Allow: /
+Disallow: /verify/
+Disallow: /how-it-works/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /verify/
+Disallow: /how-it-works/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /verify/
+Disallow: /how-it-works/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /verify/
+Disallow: /how-it-works/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /verify/
+Disallow: /how-it-works/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /verify/
+Disallow: /how-it-works/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /verify/
+Disallow: /how-it-works/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /verify/
+Disallow: /how-it-works/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /verify/
+Disallow: /how-it-works/
+
+Sitemap: https://www.pratheeshprakash.com/sitemap.xml
+# AI-readable profile summaries:
+# https://www.pratheeshprakash.com/llms.txt
+# https://www.pratheeshprakash.com/llms-full.txt

@@ -1,0 +1,41 @@
+# Pratheesh Prakash — Autonomous Robotics Systems Architect
+
+> From silicon to autonomy - I build robotics & IoT systems that work in the real world.
+
+I am an Autonomous Robotics Systems Architect with more than one and a half decades of end-to-end product development experience spanning robotics, embedded devices, and industrial IoT. My engineering philosophy centers on bridging the gap between hardware constraints and software intelligence to build reliable, real-world systems.
+
+- **Location:** Sønderborg, Denmark (Open to Global Remote)
+- **Highlights:** 15+ Years in Industry | 3,000+ Schools Impacted | 40 Under 40 National Award | IEEE Published Author
+- **Core Stack:** ROS / ROS2, SLAM Navigation, Motion Planning, Kinematics, SIL / HIL Testing, Gazebo / RViz Sim, URDF Modeling, Sensor Fusion, C++ (C++14/17), Python, JavaScript / Node.js, React.js, STM32 / ESP32 / Atmega, RTOS (FreeRTOS), PCB Design (KiCad/Eagle), SPI / I2C / UART / CAN
+
+## Canonical Profile & Documentation
+
+- [Portfolio Homepage](https://www.pratheeshprakash.com/): Interactive portfolio, architecture overview, and full systems timeline
+- [Complete AI-Readable Dossier](https://www.pratheeshprakash.com/llms-full.txt): Full career history, detailed project architectures, milestones, skills matrix, and advisory offerings
+- [Curriculum Vitae (PDF)](https://www.pratheeshprakash.com/content/Pratheesh_CV_Autonomous_Robotics_Systems_Architect.pdf): Downloadable CV of Pratheesh Prakash
+- [LinkedIn Profile](https://www.linkedin.com/in/pratheeshprakash): Professional profile, career history, and recommendations
+- [GitHub Profile](https://github.com/pratheeshprakash): Open-source code and robotics/tooling repositories
+
+## Featured Systems & Projects
+
+- **Automated Safety-Zone Generator (2025)**: Developed an automated tool that uses robot URDF models to calculate dynamic safety zones for LiDAR systems, reducing configuration effort from months to hours. [LiDAR Safety Fields, URDF Modeling, Kinematics, Python, Automation Tooling]
+- **SIL & HIL Simulation Platform (2025)**: Created high-fidelity SIL and HIL simulation frameworks alongside Safety PLC and battery emulators to validate robotics software without physical hardware. [SIL / HIL Testing, Safety PLC Emulator, Gazebo / RViz Sim, Python, React, WebSockets]
+- **Autonomous Systems Dashboard (2024)**: Developed a Hardware in Loop system for Visualisation of Robotics and sensors data on a web based interface, using Websockets and JavaScript. [Web Visualiser, Plus +1 GUIDE, HIL, WebSockets, JS, Point Cloud, LIDAR]
+- **Automated Baggage Handling Robot (2024)**: Developed an intelligent robotic system for automated baggage handling in airports, featuring obstacle detection and smart routing capabilities. [PLUS +1 GUIDE, LIDAR, RADAR, Real-time Systems]
+- **Fill and Finish (2023)**: Designed and developed a robotic cell for vial filling and capping in aseptic conditions, optimizing efficiency with Staubli TX260 Robot and Hybrid Gripper. [ROS2, Gazebo, Rviz, Robotic Arm]
+- **Smart Dose (2022)**: Designed robotic cells with Omron TM5-900 manipulators and Schunk EGH 80 grippers to automate and optimize medicine delivery assembly. [ROS2, Gazebo, Rviz, Robotic Arm]
+- **Maritime Navigation Telemetry Console (2021)**: Developed an integrated telemetry system for ships to be monitored from ground control stations, optimize routes, reduce emissions, and ensure compliance, with a backup solution for network interruptions. [Python, JavaScript, Node.js, React, HMI, UI/UX, Telemetry, Navigation, Networking]
+- **NavApp (2021)**: Designed and developed an intuitive HMI for the in-house AMR robots ARC(Autonomous Robotic Carrier), enhancing data visualization, task sequencing, and fleet management integration. [ROS, JavaScript, Node.js, React, LIDAR, HMI, UI/UX]
+
+## Recognition & Publications
+
+- **40 Under 40 Award** (The New Indian Express, 2018): Honored as one of the top 40 young innovators under 40 in India for pioneering work in robotics education and development.
+- **IEEE Published Researcher** (IEEE, 2022): Co-authored and published 'A Study on Intuitive Interaction between Mobile Robots and Humans' detailing HMI design paradigms.
+- **Electronics @ School** (Kerala IT Mission, 2015): Spearheaded the design, DFM, and distribution of 3,700+ DIY STEM kits to over 3,000 schools across Kerala, training 1,200+ teachers.
+- **IoT and Technical Consultant** (Water Authority of Jordan, 2019): Consulted on water pump station automation, integrating IoT systems to optimize pressure control and improve operational efficiency.
+
+## Contact
+
+- Email: pratheeshprakash@gmail.com
+- LinkedIn: https://www.linkedin.com/in/pratheeshprakash
+- GitHub: https://github.com/pratheeshprakash

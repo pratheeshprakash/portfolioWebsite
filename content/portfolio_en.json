@@ -719,9 +719,11 @@
     }
   ],
   "seo": {
-    "title": "Pratheesh Prakash - Robotics & Embedded Systems Engineer",
-    "description": "Pratheesh Prakash - Robotics & Embedded Systems Engineer Portfolio",
+    "title": "Pratheesh Prakash — Autonomous Robotics Systems Architect",
+    "description": "Autonomous Robotics Systems Architect with 15+ years building AMRs, ROS/ROS2 stacks, safety LiDAR fields, HIL/SIL simulation platforms, drones, and industrial IoT systems.",
     "keywords": [
+      "autonomous robotics systems architect",
+      "lead robotics engineer",
       "robotics engineer",
       "control systems engineer",
       "autonomous control systems engineer",
@@ -729,11 +731,16 @@
       "senior robotics engineer",
       "senior control systems engineer",
       "senior autonomous control systems engineer",
-      "senior motions planning engineer",
+      "senior motion planning engineer",
       "principal robotics engineer",
       "principal control systems engineer",
       "principal autonomous control systems engineer",
       "principal motion planning engineer",
+      "AMR engineer",
+      "ROS2 architect",
+      "HIL SIL simulation",
+      "LiDAR safety fields",
+      "URDF kinematics",
       "robotics",
       "embedded systems",
       "hardware design",
@@ -746,7 +753,8 @@
       "flight controller design",
       "drone control systems",
       "aerial robotics",
-      "agentic workflow"
+      "agentic workflow",
+      "Denmark robotics engineer"
     ]
   }
 }
